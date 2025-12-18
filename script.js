@@ -54,11 +54,10 @@ const newEmail = document.getElementById('email');
 const newImage = document.getElementById('image');
 
 
-// Evento al submit sul form per aggiungere nuovo membro, richiamando la funzione addMember
-form.addEventListener("submit", addMember);
 
 
-// FUNZIONI
+
+
 
 // Funzione per mostrare le cards in pagina
 function Cards(Array, Output) {
@@ -71,9 +70,9 @@ function Cards(Array, Output) {
  Output.innerHTML = cards;
 };
 
-// Funzione che genera la card
+
 function createCard(member) {
-  // Genero l'HTML della singola card
+  //HTML della singola card
   const card = `<div class="team-card d-flex">
                 <div class="card-image">
                 <img src="${member.img}" alt="${member.name}">
